@@ -1,0 +1,119 @@
+* {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Roboto', sans-serif;
+            background-color: #f7e6e9;
+            color: #333;
+            line-height: 1.6;
+            padding: 20px;
+        }
+
+        :root {
+            --product-bg-color: #ffffff;
+            --title-color: #FF69B4;
+            --accent-color: #795548;
+            --text-color: #333;
+        }
+
+        .back-btn {
+            position: flex;
+            top: 15px;
+            left: 15px;
+            background-color: #5c4033;
+            color: #fff;
+            padding: 10px 15px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: bold;
+            box-shadow: 0 3px 5px rgba(0, 0, 0, 0.2);
+            transition: background-color 0.3s;
+            z-index: 999;
+        }
+
+        .back-btn:hover {
+            background-color: #3e2a1f;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+            margin-top: 50px;
+        }
+
+        .logo {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            border: 3px dotted var(--accent-color);
+            padding: 5px;
+        }
+
+        .main-title {
+            font-family: 'Sacramento', cursive;
+            font-size: 2.5rem;
+            color: var(--accent-color);
+            margin-top: 10px;
+        }
+
+        .product-section {
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        .section-title {
+            font-size: 1.8rem;
+            color: var(--title-color);
+            border-bottom: 2px solid var(--title-color);
+            margin-bottom: 20px;
+            display: inline-block;
+        }
+
+        /* Cada produto em seu container */
+        .product-container {
+            background-color: var(--product-bg-color);
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            padding: 15px 20px;
+            margin-bottom: 20px;
+        }
+
+        .product-title {
+            color: var(--accent-color);
+            font-weight: bold;
+            font-size: 1.1rem;
+            margin-bottom: 6px;
+        }
+
+        .product-details {
+            color: var(--text-color);
+            font-size: 0.95rem;
+            margin-bottom: 10px;
+        }
+
+        .whatsapp-btn {
+            background-color: var(--title-color);
+            color: white;
+            padding: 8px 16px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: background-color 0.3s;
+        }
+
+        .whatsapp-btn:hover {
+            background-color: var(--accent-color);
+        }
+
+        @media (max-width: 600px) {
+            .product-container {
+                padding: 12px 15px;
+            }
+
+            .product-title {
+                font-size: 1rem;
+            }
+        }

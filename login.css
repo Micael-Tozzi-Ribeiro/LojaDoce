@@ -1,0 +1,177 @@
+:root {
+    --rosa-claro: #fcdfe8;
+    --marrom-chocolate: #7a4a35;
+    --rosa-pink: #c71585;
+}
+
+/* Fundo geral */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    position: relative;
+    background: linear-gradient(135deg, #fcdfe8, #ffeef5);
+    background-size: 400% 400%;
+    animation: animarDegrade 5s ease infinite;
+}
+
+@keyframes animarDegrade {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+/* Fundo de granulados */
+.granulado-bg {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    pointer-events: none;
+    overflow: hidden;
+    z-index: 0;
+}
+
+.granulado {
+    position: absolute;
+    border-radius: 50%;
+    opacity: 1;
+    animation: floatUp 12s linear infinite;
+    box-shadow: 0 0 6px rgba(0, 0, 0, 0.15);
+}
+
+@keyframes floatUp {
+    0% {
+        transform: translateY(100vh) translateX(0) scale(1);
+        opacity: 1;
+    }
+
+    100% {
+        transform: translateY(-10vh) translateX(20px) scale(1.1);
+        opacity: 0;
+    }
+}
+
+/* Card centralizado */
+.form-container {
+    background: #fff;
+    border-radius: 20px;
+    border: 4px solid var(--marrom-chocolate);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, .15);
+    width: 100%;
+    max-width: 400px;
+    padding: 50px 35px 35px;
+    text-align: center;
+    position: relative;
+    z-index: 10;
+}
+
+/* Logo redonda */
+.logo-sobre {
+    width: 190px;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid var(--marrom-chocolate);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    position: absolute;
+    top: -90px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #fff;
+}
+
+h2 {
+    margin-top: 70px;
+    margin-bottom: 20px;
+    font-size: 1.8rem;
+    color: var(--rosa-pink);
+}
+
+label {
+    display: block;
+    text-align: left;
+    margin: 12px 0 6px;
+    font-weight: bold;
+    color: var(--marrom-chocolate);
+    font-size: 0.95rem;
+}
+
+input {
+    width: 90%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    outline: none;
+    font-size: 1rem;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+input:focus {
+    border-color: var(--rosa-pink);
+    box-shadow: 0 0 5px rgba(199, 21, 133, 0.5);
+}
+
+.btn-entrar {
+    width: 100%;
+    padding: 14px;
+    margin-top: 20px;
+    background: var(--marrom-chocolate);
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.btn-entrar:hover {
+    background: #5a3226;
+}
+
+/* Botão voltar */
+.btn-voltar {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    background-color: #7a4a35;
+    /* marrom chocolate */
+    color: #fff;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    padding: 10px 18px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+    transition: background-color 0.3s;
+    z-index: 1000;
+}
+
+.btn-voltar:active,
+.btn-voltar:focus {
+    background-color: #3d1414 !important;
+    outline: none;
+}
+
+.btn-voltar:focus,
+.btn-entrar:focus {
+    outline: none;
+    box-shadow: 0 0 6px rgba(122, 74, 53, 0.7);
+}
+
+.btn-voltar:hover {
+    background-color: #5a2020;
+}

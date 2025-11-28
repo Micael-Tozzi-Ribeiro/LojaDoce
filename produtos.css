@@ -1,0 +1,136 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #f7e6e9;
+    color: #333;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    --pink: #FF69B4;
+    --brown: #795548;
+    --white: #ffffff;
+}
+
+/* 🔹 Menu no topo */
+.top-links {
+    width: 100%;
+    background-color: #f7e6e9;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding: 12px 0;
+    border-bottom: 2px solid var(--brown);
+    margin: 0;
+    margin-bottom: 30px;
+}
+
+.top-links a {
+    text-decoration: none;
+    color: var(--brown);
+    font-weight: 700;
+    font-size: 1.1rem;
+    transition: color 0.3s;
+}
+
+.top-links a:hover {
+    color: var(--pink);
+}
+
+.header {
+    text-align: center;
+    margin-top: 10px;
+    margin-bottom: 40px;
+}
+
+.logo {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    border: 3px dotted var(--brown);
+    padding: 5px;
+}
+
+.main-title {
+    font-family: 'Sacramento', cursive;
+    font-size: 2.8rem;
+    color: var(--brown);
+    margin-top: 10px;
+}
+
+.section {
+    background-color: var(--white);
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    padding: 25px;
+    max-width: 700px;
+    margin: 0 auto 30px auto;
+    text-align: center;
+}
+
+.section-title {
+    font-family: 'Roboto', sans-serif;
+    font-weight: 700;
+    font-size: 1.8rem;
+    color: var(--pink);
+    margin-bottom: 20px;
+    border-bottom: 2px solid var(--pink);
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+.section img {
+    display: block;
+    margin: 0 auto 20px auto;
+    width: 55%;
+    max-width: 260px;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.section img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+}
+
+.btn {
+    background-color: var(--pink);
+    color: white;
+    padding: 10px 24px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1rem;
+    transition: background-color 0.3s, transform 0.2s;
+    display: inline-block;
+}
+
+.btn:hover {
+    background-color: var(--brown);
+    transform: scale(1.05);
+}
+
+@media (max-width: 600px) {
+    .section {
+        padding: 20px 15px;
+    }
+
+    .section img {
+        width: 80%;
+        max-width: 240px;
+    }
+
+    .btn {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+}

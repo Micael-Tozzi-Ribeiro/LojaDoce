@@ -1,0 +1,227 @@
+:root {
+    --cor-fundo-principal: #fcdfe8;
+    --cor-tipografia: #5c3822;
+    --cor-rosa-claro: #fbe6ec;
+    --cor-rosa-escuro: #f9c2d1;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: var(--cor-fundo-principal);
+    color: var(--cor-tipografia);
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    text-align: center;
+    background-image:
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' opacity='0.15'%3E%3Crect x='10' y='10' width='3' height='15' fill='%23e55373' transform='rotate(30,11,11)'/%3E%3Crect x='40' y='50' width='3' height='15' fill='%23e55373' transform='rotate(60,41,51)'/%3E%3Crect x='70' y='25' width='3' height='15' fill='%23e55373' transform='rotate(90,71,26)'/%3E%3Crect x='90' y='70' width='3' height='15' fill='%23e55373' transform='rotate(120,91,71)'/%3E%3C/svg%3E");
+    background-repeat: repeat;
+    background-size: 60px;
+    position: relative;
+}
+
+.container {
+    max-width: 550px;
+    background-color: rgba(255, 255, 255, 0.8);
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+    position: relative;
+    z-index: 10;
+}
+
+.titulo {
+    font-size: 3.5rem;
+    line-height: 1.2;
+    margin: 0;
+}
+
+.titulo .doce {
+    font-family: 'Dancing Script', cursive;
+    font-weight: 400;
+    font-size: 4rem;
+}
+
+.titulo .memoria {
+    font-family: 'Varela Round', sans-serif;
+    font-weight: 300;
+    letter-spacing: 1px;
+    font-size: 3.5rem;
+}
+
+.subtitulo {
+    font-family: 'Roboto', sans-serif;
+    font-size: 1.1rem;
+    margin-top: 10px;
+    color: #7b5840;
+}
+
+.imagem-div {
+    background-color: #fbe6ec;
+    border: 4px solid #f9c2d1;
+    border-radius: 50%;
+    margin-top: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    box-sizing: border-box;
+    aspect-ratio: 1 / 1;
+    /*  Mantém a forma quadrada */
+    width: 80%;
+    max-width: 350px;
+    /* opcional: limita o tamanho máximo */
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.imagem-div img {
+    max-width: 100%;
+    height: auto;
+    border: #5c3822 4px solid;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+
+.granulado-bg {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    pointer-events: none;
+    overflow: hidden;
+    z-index: 0;
+}
+
+.granulado {
+    position: absolute;
+    border-radius: 50%;
+    opacity: 1;
+    animation: floatUp 12s linear infinite;
+    box-shadow: 0 0 6px rgba(0, 0, 0, 0.15);
+}
+
+@keyframes floatUp {
+    0% {
+        transform: translateY(100vh) translateX(0) scale(1);
+        opacity: 1;
+    }
+
+    100% {
+        transform: translateY(-10vh) translateX(20px) scale(1.1);
+        opacity: 0;
+    }
+}
+
+/* Botão Login */
+.btn-login {
+    position: fixed;
+    bottom: 0px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #c71585;
+    color: white;
+    border: none !important;
+    padding: 12px 24px;
+    font-size: 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    user-select: none;
+    z-index: 1000;
+    box-shadow: none !important;
+    outline: none !important;
+    background-clip: padding-box !important;
+    -webkit-tap-highlight-color: transparent !important;
+}
+.btn-login *,
+.btn-login:before,
+.btn-login:active {
+    background-color: #ff69b4;
+    outline: none !important;
+    box-shadow: none !important;
+    border: none;
+    text-decoration: none;
+}
+
+/* Menu */
+.menu-toggle {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    font-size: 40px;
+    cursor: pointer;
+    z-index: 1100;
+    color: #333;
+    user-select: none;
+}
+
+.menu {
+    position: fixed;
+    top: 0;
+    left: -250px;
+    /* escondido inicialmente */
+    width: 250px;
+    height: 100%;
+    background-color: #f1f1f1;
+    box-shadow: 2px 0 5px rgba(0, 0, 0, 0.3);
+    display: flex;
+    flex-direction: column;
+    padding-top: 60px;
+    transition: left 0.3s ease;
+    z-index: 1000;
+}
+
+/* 🔹 Ajustes para telas grandes (PC) */
+@media (min-width: 900px) {
+    .container {
+        max-width: 500px;
+        padding: 30px;
+    }
+
+    .titulo {
+        font-size: 2.5rem;
+    }
+
+    .titulo .doce {
+        font-size: 3rem;
+    }
+
+    .titulo .memoria {
+        font-size: 2.6rem;
+    }
+
+    .subtitulo {
+        font-size: 1rem;
+    }
+
+    .imagem-div {
+        padding: 10px;
+        border-radius: 400px;
+    }
+
+    .imagem-div img {
+        border-radius: 300px;
+        max-width: 80%;
+    }
+}
+
+.menu a {
+    padding: 15px 20px;
+    text-decoration: none;
+    color: #333;
+    font-size: 18px;
+    transition: background 0.3s;
+}
+
+.menu a:hover {
+    background-color: #ddd;
+}
+
+.menu.active {
+    left: 0;
+}

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login - Doce Memória</title>
+    <link rel="stylesheet" href="login.css" />
+</head>
+
+<body>
+    <!-- Fundo de granulados -->
+    <div class="granulado-bg" aria-hidden="true">
+        <div class="granulado"
+            style="width:18px; height:18px; background:#e55373; top:90%; left:20%; animation-delay: 0s;"></div>
+        <div class="granulado"
+            style="width:14px; height:14px; background:#d94f55; top:85%; left:40%; animation-delay: 2s;"></div>
+        <div class="granulado"
+            style="width:16px; height:16px; background:#f77f45; top:92%; left:60%; animation-delay: 4s;"></div>
+        <div class="granulado"
+            style="width:12px; height:12px; background:#4caf50; top:88%; left:80%; animation-delay: 1s;"></div>
+        <div class="granulado"
+            style="width:15px; height:15px; background:#e94e1b; top:95%; left:50%; animation-delay: 3s;"></div>
+        <div class="granulado"
+            style="width:17px; height:17px; background:#f9c74f; top:89%; left:70%; animation-delay: 5s;"></div>
+    </div>
+
+    <a href="home.html" class="btn-voltar">Voltar</a>
+
+    <!-- Card de login -->
+    <div class="form-container">
+        <img class="logo-sobre" src="https://i.imgur.com/VeOVgl0.jpeg" alt="Logo Doce Memória" />
+
+        <h2>Área de Login</h2>
+        <form id="formLogin">
+            <label for="nome">Nome completo</label>
+            <input type="text" id="nome" name="nome" placeholder="Digite seu nome completo" required>
+
+            <label for="escola">Nome da escola</label>
+            <input type="text" id="escola" name="escola" placeholder="Digite o nome da sua escola" required>
+
+            <button class="btn-entrar" type="submit">Entrar</button>
+        </form>
+    </div>
+
+    <script>
+        const form = document.getElementById("formLogin");
+
+        form.addEventListener("submit", (e) => {
+            e.preventDefault();
+
+            const nome = document.getElementById("nome").value.trim();
+            const escola = document.getElementById("escola").value.trim();
+
+            if (nome && escola) {
+                window.location.href = "produtos.html";
+            } else {
+                alert("Preencha todos os campos!");
+            }
+        });
+    </script>
+</body>
+
+</html>
